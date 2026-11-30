@@ -1,6 +1,6 @@
 # Hii, I'm Jason
 
-I'm in my last year @ UofT pursuing a double specialist in Computer Science and Applied Mathematics in Economics and Finance.
+I'm a UofT student with a double specialist in Computer Science and Applied Mathematics in Economics and Finance.
 
 Troughout my study, I have also entertained the idea of doing internships to turn the theories learned from class into useful products. My work experiences mainly lies in two fields: full-stack development and quantative analysis. You can find more details on my [LinkedIn](https://www.linkedin.com/in/jason-chen-246b3b235/).
 
